@@ -54,5 +54,13 @@ const { title, description = "Personal site of Theisen Sanders, founder and CTO 
     <main>
       <slot />
     </main>
+    {import.meta.env.PROD && (
+      <script
+        is:inline
+        type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon='{"token": "9b53d3acc5974a1bb9ea5f5e01bd1952"}'
+      ></script>
+    )}
   </body>
 </html>
