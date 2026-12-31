@@ -6,6 +6,7 @@ dist/
 
 # generated types
 .astro/
+.cloudflare/
 
 # misc
 .DS_Store
